@@ -1,0 +1,59 @@
+$cor-principal: #1db954; // verde do botão
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #ccc;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  line-height: 1.6;
+  color: #bbb;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  background-color: $cor-principal;
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  font-weight: 600;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    background-color: darken($cor-principal, 10%);
+  }
+}
+
+.empresas {
+  margin-top: 2rem;
+
+  p {
+    color: #888;
+    font-size: 0.9rem;
+  }
+
+  .logos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .logo {
+    border: 1px solid #333;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: #0f0f0f;
+    font-weight: 600;
+  }
+}
