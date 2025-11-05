@@ -1,19 +1,24 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jailton Magno - Especialista em Surdo</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <header class="header">
-    <nav>
-      <ul>
+    <nav class="navbar">
+      <h1 class="logo">Jailton Magno</h1>
+
+      <button class="navbar__toggle" aria-label="Abrir menu">☰</button>
+
+      <ul class="navbar__menu">
         <li><a href="#">Sobre percussão</a></li>
         <li><a href="#">Experiência</a></li>
         <li><a href="#">Entre em contato</a></li>
       </ul>
+
       <div class="social">
         <a href="#">in</a>
         <a href="#">F</a>
@@ -23,12 +28,12 @@
 
   <main class="container">
     <div class="text-content">
-      <h1>Jailton Magno</h1>
       <h2>Percussionista Especialista em Surdo</h2>
       <p>
-        Sou representante da bateria do meu curso, mestre em percussão, toco repique e caixa/tarol. Sou especialista em surdo.
+        Sou representante da bateria do meu curso, mestre em percussão, toco repique e caixa/tarol.
+        Tenho experiência com apresentações e ensino musical. Sou especialista em surdo.
       </p>
-      <button class="btn">Venha Aprender comigo></button>
+      <button class="btn">Venha aprender comigo</button>
 
       <div class="empresas">
         <p>Tocou no:</p>
@@ -42,8 +47,21 @@
     </div>
 
     <div class="image-content">
-      <img src="img/jailtao.jpeg" alt="Jailton Magno">
+      <img src="assets/img/jailtao.jpeg" alt="Jailton Magno tocando surdo" />
     </div>
   </main>
+
+  <script>
+    const toggle = document.querySelector(".navbar__toggle");
+    const menu = document.querySelector(".navbar__menu");
+
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("active");
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") menu.classList.remove("active");
+    });
+  </script>
 </body>
 </html>
