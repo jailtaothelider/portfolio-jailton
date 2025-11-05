@@ -1,67 +1,59 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jailton Magno - Especialista em Surdo</title>
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <header class="header">
-    <nav class="navbar">
-      <h1 class="logo">Jailton Magno</h1>
-
-      <button class="navbar__toggle" aria-label="Abrir menu">☰</button>
-
-      <ul class="navbar__menu">
-        <li><a href="#">Sobre percussão</a></li>
-        <li><a href="#">Experiência</a></li>
-        <li><a href="#">Entre em contato</a></li>
+<body class="bg-gray-50 text-gray-900 font-sans">
+  
+  <!-- Cabeçalho -->
+  <header class="bg-white shadow-md">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <ul class="flex gap-6">
+        <li><a href="#" class="text-gray-700 hover:text-blue-600">Sobre percussão</a></li>
+        <li><a href="#" class="text-gray-700 hover:text-blue-600">Experiência</a></li>
+        <li><a href="#" class="text-gray-700 hover:text-blue-600">Contato</a></li>
       </ul>
-
-      <div class="social">
-        <a href="#">in</a>
-        <a href="#">F</a>
+      <div class="flex gap-4 text-xl">
+        <a href="#" class="hover:text-blue-600">in</a>
+        <a href="#" class="hover:text-blue-600">F</a>
       </div>
     </nav>
   </header>
 
-  <main class="container">
-    <div class="text-content">
-      <h2>Percussionista Especialista em Surdo</h2>
-      <p>
+  <!-- Seção Principal -->
+  <main class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between py-16 px-6 gap-10">
+    
+    <!-- Texto -->
+    <div class="max-w-lg">
+      <h1 class="text-4xl md:text-5xl font-bold text-blue-700 mb-2">Jailton Magno</h1>
+      <h2 class="text-2xl text-gray-700 mb-4">Percussionista Especialista em Surdo</h2>
+      <p class="text-gray-600 leading-relaxed mb-6">
         Sou representante da bateria do meu curso, mestre em percussão, toco repique e caixa/tarol.
-        Tenho experiência com apresentações e ensino musical. Sou especialista em surdo.
+        Tenho paixão por ensinar e transmitir a força do ritmo. Sou especialista em surdo.
       </p>
-      <button class="btn">Venha aprender comigo</button>
+      <button class="bg-blue-700 text-white px-5 py-2 rounded-lg hover:bg-blue-800 transition">
+        Venha aprender comigo
+      </button>
 
-      <div class="empresas">
-        <p>Tocou no:</p>
-        <div class="logos">
-          <div class="logo">Amistosos do IFZN</div>
-          <div class="logo">Amistosos de Informática</div>
-          <div class="logo">Intercampi Fase Regional</div>
-          <div class="logo">Intercampi Fase Nacional</div>
+      <div class="mt-10">
+        <p class="font-semibold text-gray-700 mb-3">Tocou no:</p>
+        <div class="grid grid-cols-2 gap-4 text-center">
+          <div class="bg-gray-100 rounded p-3 shadow">Amistosos do IFZN</div>
+          <div class="bg-gray-100 rounded p-3 shadow">Amistosos de Informática</div>
+          <div class="bg-gray-100 rounded p-3 shadow">Intercampi Fase Regional</div>
+          <div class="bg-gray-100 rounded p-3 shadow">Intercampi Fase Nacional</div>
         </div>
       </div>
     </div>
 
-    <div class="image-content">
-      <img src="assets/img/jailtao.jpeg" alt="Jailton Magno tocando surdo" />
+    <!-- Imagem -->
+    <div class="flex justify-center">
+      <img src="img/jailtao.jpeg" alt="Jailton Magno" class="rounded-2xl shadow-lg w-64 md:w-80 object-cover">
     </div>
   </main>
 
-  <script>
-    const toggle = document.querySelector(".navbar__toggle");
-    const menu = document.querySelector(".navbar__menu");
-
-    toggle.addEventListener("click", () => {
-      menu.classList.toggle("active");
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") menu.classList.remove("active");
-    });
-  </script>
 </body>
 </html>
